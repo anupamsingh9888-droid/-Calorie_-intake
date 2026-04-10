@@ -91,3 +91,4 @@ if do_you_want_permission("Do you want to save todays report"):
         report.write(f"Average calorie\t{calc_avg_calorie()}\n")
 else:
     print("Action Cancelled!")
+    print("Thanks for using the Daily Calorie Tracker! Have a great day!")
